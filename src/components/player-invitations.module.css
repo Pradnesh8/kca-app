@@ -1,0 +1,169 @@
+.container {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.header h2 {
+    color: #0e5a43;
+    margin: 0;
+    font-size: 1.3rem;
+}
+
+.invitationList {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.invitationCard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem;
+    background: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    transition: border-color 0.2s;
+}
+
+.invitationCard:hover {
+    border-color: #ddd;
+}
+
+.invitationInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.teamName {
+    font-weight: 700;
+    color: #10221e;
+    font-size: 1.1rem;
+}
+
+.captainName {
+    color: #66726e;
+    font-size: 0.9rem;
+}
+
+.invitedDate {
+    color: #66726e;
+    font-size: 0.8rem;
+}
+
+.expiryWarning {
+    color: #d97706;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.expired {
+    color: #c33;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.acceptButton {
+    padding: 0.6rem 1.2rem;
+    background: #0e5a43;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-size: 0.9rem;
+}
+
+.acceptButton:hover {
+    background: #0a4332;
+}
+
+.acceptButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.declineButton {
+    padding: 0.6rem 1.2rem;
+    background: white;
+    color: #c33;
+    border: 1px solid #fcc;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 0.9rem;
+}
+
+.declineButton:hover {
+    background: #fee;
+}
+
+.declineButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.empty {
+    text-align: center;
+    padding: 2rem;
+    color: #66726e;
+}
+
+.loading {
+    text-align: center;
+    padding: 2rem;
+    color: #66726e;
+}
+
+.error {
+    background: #fee;
+    color: #c33;
+    padding: 1rem;
+    border-radius: 4px;
+    border-left: 4px solid #c33;
+    margin-bottom: 1rem;
+}
+
+.success {
+    background: #f0fdf4;
+    color: #16a34a;
+    padding: 1rem;
+    border-radius: 4px;
+    border-left: 4px solid #16a34a;
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+    .invitationCard {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: stretch;
+    }
+
+    .actions {
+        justify-content: stretch;
+    }
+
+    .acceptButton,
+    .declineButton {
+        flex: 1;
+        text-align: center;
+    }
+}

@@ -1,0 +1,124 @@
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.header {
+    margin-bottom: 2rem;
+}
+
+.header h1 {
+    color: #0e5a43;
+    margin: 0;
+}
+
+.noTeam {
+    text-align: center;
+    padding: 2rem;
+}
+
+.noTeam p {
+    color: #666;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+.teamCard {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.teamHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.teamHeader h2 {
+    color: #0e5a43;
+    margin: 0 0 0.5rem 0;
+}
+
+.city {
+    color: #666;
+    margin: 0;
+}
+
+.status {
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.status.under_review {
+    background: #fffbf0;
+    color: #d97706;
+}
+
+.status.active {
+    background: #f0fdf4;
+    color: #16a34a;
+}
+
+.teamInfo {
+    margin-bottom: 2rem;
+}
+
+.infoRow {
+    padding: 0.75rem 0;
+    color: #333;
+}
+
+.infoRow strong {
+    color: #0e5a43;
+    display: inline-block;
+    min-width: 120px;
+}
+
+.actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.actionButton {
+    padding: 0.75rem 1.5rem;
+    background: #0e5a43;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.actionButton:hover {
+    background: #0a4332;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 1rem;
+    }
+
+    .teamHeader {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .actionButton {
+        width: 100%;
+    }
+}

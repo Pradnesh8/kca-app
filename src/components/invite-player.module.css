@@ -1,0 +1,197 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.modal {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    max-width: 520px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.modalHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.modalHeader h2 {
+    color: #0e5a43;
+    margin: 0;
+    font-size: 1.3rem;
+}
+
+.closeButton {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #66726e;
+    cursor: pointer;
+    padding: 0.25rem;
+    line-height: 1;
+}
+
+.closeButton:hover {
+    color: #10221e;
+}
+
+.searchBox {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.searchBox input {
+    flex: 1;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+.searchBox input:focus {
+    outline: none;
+    border-color: #0e5a43;
+    box-shadow: 0 0 0 3px rgba(14, 90, 67, 0.1);
+}
+
+.searchButton {
+    padding: 0.75rem 1.25rem;
+    background: #0e5a43;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.searchButton:hover {
+    background: #0a4332;
+}
+
+.searchButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.results {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.playerResult {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem;
+    background: #f9f9f9;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.playerResultInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.playerResultName {
+    font-weight: 600;
+    color: #10221e;
+}
+
+.playerResultKcaId {
+    color: #66726e;
+    font-size: 0.85rem;
+    font-family: monospace;
+}
+
+.playerResultCategory {
+    font-size: 0.8rem;
+    color: #0e5a43;
+    text-transform: capitalize;
+}
+
+.inviteResultButton {
+    padding: 0.5rem 1rem;
+    background: #0e5a43;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: background 0.2s;
+}
+
+.inviteResultButton:hover {
+    background: #0a4332;
+}
+
+.inviteResultButton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.inviteResultButton.sent {
+    background: #e8f5e9;
+    color: #16a34a;
+    cursor: default;
+}
+
+.noResults {
+    text-align: center;
+    padding: 2rem;
+    color: #66726e;
+}
+
+.error {
+    background: #fee;
+    color: #c33;
+    padding: 0.75rem;
+    border-radius: 4px;
+    border-left: 4px solid #c33;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+.success {
+    background: #f0fdf4;
+    color: #16a34a;
+    padding: 0.75rem;
+    border-radius: 4px;
+    border-left: 4px solid #16a34a;
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .modal {
+        padding: 1.5rem;
+    }
+
+    .searchBox {
+        flex-direction: column;
+    }
+
+    .playerResult {
+        flex-direction: column;
+        gap: 0.75rem;
+        align-items: stretch;
+    }
+}
